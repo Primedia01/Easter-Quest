@@ -261,7 +261,7 @@ export default function LandingPage() {
                         type="tel"
                         value={phone}
                         onChange={(e) => setPhone(e.target.value)}
-                        placeholder="+971 50 000 0000"
+                        placeholder="+27 82 000 0000"
                         data-testid="input-phone"
                       />
                     </div>
